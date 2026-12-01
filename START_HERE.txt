@@ -1,0 +1,44 @@
+====================================================================
+STARFALL — START HERE (First-Time Setup Guide in VS Code)
+====================================================================
+
+Welcome to STARFALL ("Every little moment deserves to shine")!
+Follow these simple steps after extracting STARFALL-FullStack-Project.zip:
+
+STEP 1: Open in VS Code
+  1. Extract the ZIP folder so you see the `STARFALL` directory.
+  2. Open VS Code -> File -> Open Folder -> select the `STARFALL` folder.
+  3. Open the VS Code integrated terminal (Ctrl + `).
+
+STEP 2: Configure Environment Variables (Recommended)
+  Run this command (or copy server/.env.example to server/.env manually):
+    copy server\.env.example server\.env      (Windows CMD/PowerShell)
+    cp server/.env.example server/.env        (macOS/Linux)
+  Optionally edit `JWT_SECRET` inside `server/.env`.
+
+STEP 3: Install All Dependencies
+  In the terminal (inside the `STARFALL` folder), run:
+    npm run install:all
+
+STEP 4: Initialize Database (Optional — also runs automatically on start)
+    npm run db:init
+    npm run db:seed
+
+STEP 5: Start Frontend + Backend Together
+    npm run dev
+
+  Wait a few seconds until you see:
+    [SERVER] STARFALL server listening on http://localhost:5000
+    [CLIENT] Local: http://localhost:5173/
+
+STEP 6: Open the App in Your Browser
+  Visit: http://localhost:5173
+
+STEP 7: Test Real-Time Shooting Stars
+  1. Open http://localhost:5173/sky in TWO browser tabs side by side.
+  2. In Tab 1, click "Sign Up" to create an account, then click "Share a Moment".
+  3. Post your happy moment and watch it shoot across Tab 2's sky in real time!
+  4. Visit /replay to watch the Daily Sky Replay animation.
+
+Enjoy exploring STARFALL!
+====================================================================
